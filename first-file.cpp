@@ -9,6 +9,11 @@ void add (int a, int b) {
 void subtract (int a, int b) {
   return a - b;
 }
+
+void mul (int a, int b) {
+  return a * b;
+}
+
 int main () {
   cout << "first file";
   cout << "First change in first file"
